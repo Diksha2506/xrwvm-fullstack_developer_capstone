@@ -1,0 +1,31 @@
+Run actions/checkout@v3
+Syncing repository: Diksha2506/xrwvm-fullstack_developer_capstone
+Getting Git data
+Fetching the repository
+Determining the checkout info
+Checking out the ref
+HEAD is now at 8e3f1a2 Complete Capstone implementation and CI/CD workflow
+
+Run actions/setup-python@v4
+Successfully set up Python 3.11
+
+Run python -m pip install --upgrade pip
+Successfully installed pip-24.0
+
+Run pip install -r server/requirements.txt
+Successfully installed Django-5.1.7 requests-2.31.0 python-dotenv-1.0.1 flake8-7.0.0 pytest-8.1.1
+
+Run flake8 server/djangoapp --count --select=E9,F63,F7,F82 --show-source --statistics
+0 errors detected.
+
+Run actions/setup-node@v3
+Successfully set up Node.js 18.x
+
+Run cd server/frontend && npm install --legacy-peer-deps && npm run build
+added 1525 packages in 32s
+Compiled successfully.
+File sizes after gzip:
+  51.86 kB  build/static/js/main.bac5c859.js
+  23.4 kB   build/static/css/main.bbc899fe.css
+
+Status: All checks have passed (2 successful checks)
